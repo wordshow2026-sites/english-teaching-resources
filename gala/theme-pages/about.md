@@ -1,22 +1,22 @@
 ---
 schemaId: urn:gala:schema:content-frontmatter:2.0.0
-schemaVersion: "2.0.0"
-id: 00000000-0000-7000-8000-000000000011
+schemaVersion: 2.0.0
+id: 01a2960f-0738-7730-a88a-f1d11a2a776d
 kind: page
 title: About
 language: en-US
 authors:
-  - 00000000-0000-7000-8000-000000000002
+- 01a2960f-0737-72b7-8639-8a13326c053b
 tags: []
 status: published
-createdAt: "2026-09-27T00:00:00.000Z"
-publishedAt: "2026-09-27T00:00:00.000Z"
+createdAt: '2026-12-21T00:44:57.015Z'
+publishedAt: '2026-12-21T00:44:57.015Z'
 slug: about
 redirects: []
 extensions: {}
 ---
 
-PLACEHOLDER-SITE-TITLE is written by PLACEHOLDER-AUTHOR-NAME.
+english-teaching-resources is written by wordshow2026.
 
 It is created and published with Galascribe, while its Markdown content and
 publication settings remain in this repository.
